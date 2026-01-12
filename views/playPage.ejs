@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+
+<html>
+    <%- include ("partials/head.ejs") %>
+    <body id=<%= page %>>
+        <%- include ("partials/header.ejs") %>
+        <main class="main-container">
+            <%- include ('partials/shipselector.ejs') %>
+            <%- include ('partials/canvas.ejs') %>
+            <%- include ("partials/modals.ejs") %>
+        </main>
+        <%- include ('partials/footer.ejs') %> 
+    </body>
+</html>

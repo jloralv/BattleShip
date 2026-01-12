@@ -1,0 +1,15 @@
+<html>
+    <%- include ("partials/head.ejs") %>
+    <body id="main">
+         <%- include ("partials/mainheader.ejs") %>
+        <main class="main-container">
+            <div>
+                <img src="/portada.jpg" alt="Ship Logo" style="display:block; margin:auto; width:1000px; height:500px;"></img>
+            </div>
+            <div style=" display: flex; flex-direction: column; gap: 50px;">
+                <a href="/play?type=duo" class="submit-boats-btn" style="font-size: larger;">Buscar Nuevo Adversario</a>
+                <a href="/play?type=single" class="submit-boats-btn" style="font-size: larger;">Jugar Sin Adversario></a>
+            </div>
+        </main>
+    </body>
+</html>
